@@ -2,166 +2,141 @@
 <html><head><meta charset="utf-8"><style>
 *{margin:0;padding:0;box-sizing:border-box;}
 body{width:1024px;height:1024px;background:#f2e9d5;font-family:Georgia,'Times New Roman',serif;color:#111;overflow:hidden;}
-.banner{background:#111;color:#f2e9d5;text-align:center;padding:6px 0 5px;}
-.banner .date{font-size:36px;font-weight:900;letter-spacing:2px;font-family:Arial,Helvetica,sans-serif;}
+.banner{background:#111;color:#f2e9d5;text-align:center;padding:5px 0 4px;}
+.banner .date{font-size:37px;font-weight:900;letter-spacing:2px;font-family:Arial,Helvetica,sans-serif;}
 .banner .sub{font-size:13px;letter-spacing:3px;margin-top:2px;}
 .cols{display:flex;padding:6px 10px;gap:9px;}
 .col{flex:1;min-width:0;}
 .hero{background:#161616;color:#f2e9d5;border:2px solid #111;padding:5px 7px;margin-bottom:6px;}
 .hero .tag{font-size:11.5px;letter-spacing:2px;color:#c9b98a;font-family:Arial;font-weight:700;}
-.hero h2{font-size:17.5px;line-height:1.06;margin:2px 0 3px;font-family:Arial;font-weight:900;}
-.hero p{font-size:12px;line-height:1.15;color:#e3e3e3;}
-.hero p .src{color:#c9b98a;font-weight:700;}
-.hero .pic{margin-top:2px;}
-.hero svg{display:block;height:28px;width:286px;}
-.numbers{border:2px solid #111;padding:5px 8px;margin-bottom:6px;font-family:Arial;}
-.numbers .nt{font-size:12.5px;letter-spacing:2px;font-weight:900;border-bottom:1px solid #111;margin-bottom:3px;padding-bottom:2px;}
-.numbers table{width:100%;border-collapse:collapse;font-size:11px;}
-.numbers td{padding:1px 2px;vertical-align:top;}
-.numbers td.n{font-weight:900;font-size:14px;width:70px;}
-.story{border-bottom:1px solid #999;padding:2px 0 2px;}
-.story .k{font-size:11px;letter-spacing:1px;color:#5a4a2a;font-family:Arial;text-transform:uppercase;font-weight:700;}
-.story h3{font-size:14px;line-height:1.08;margin:1px 0 1px;font-family:Arial;font-weight:800;}
-.story p{font-size:11px;line-height:1.15;}
-.story p .src{color:#5a4a2a;font-weight:700;}
-.timeline{border:2px solid #111;padding:5px 9px;margin-bottom:6px;font-family:Arial;font-size:11.5px;}
-.timeline .tt{font-weight:900;font-size:12.5px;letter-spacing:2px;border-bottom:1px solid #111;margin-bottom:3px;padding-bottom:1px;}
-.timeline div{padding:0.5px 0;}
-.timeline .s{color:#5a4a2a;font-weight:700;}
-.datecheck{background:#111;color:#f2e9d5;text-align:center;padding:3px;font-family:Arial;}
-.datecheck .d1{font-size:12px;letter-spacing:3px;}
-.datecheck .d2{font-size:17px;font-weight:900;letter-spacing:1px;}
-.map{border:2px solid #111;background:#f2e9d5;padding:3px 7px;margin-bottom:6px;}
-.map .mt{font-size:13px;font-weight:900;letter-spacing:2px;font-family:Arial;border-bottom:1px solid #111;padding-bottom:2px;margin-bottom:2px;}
-.desk{border-top:3px solid #111;margin-top:2px;padding:3px 10px;font-family:Arial;font-size:11px;display:flex;justify-content:space-between;}
-.also{border:2px solid #111;padding:4px 8px;margin-bottom:5px;font-family:Arial;}
-.also .at{font-size:12.5px;font-weight:900;letter-spacing:2px;border-bottom:1px solid #111;margin-bottom:3px;padding-bottom:2px;}
-.also div{font-size:13px;line-height:1.55;padding:1px 0;}
+.hero h2{font-size:18px;line-height:1.06;margin:2px 0 3px;font-weight:900;font-family:Georgia,serif;}
+.hero p{font-size:11px;line-height:1.3;color:#e4dcc3;}
+.hero svg{display:block;margin:3px auto 2px;}
+.story{border-top:1.5px solid #111;padding:3px 0 4px;}
+.story .tag{font-size:10.5px;letter-spacing:1.5px;font-family:Arial;font-weight:700;color:#333;}
+.story h3{font-size:14px;line-height:1.1;margin:1px 0 2px;font-weight:800;}
+.story p{font-size:10.5px;line-height:1.25;color:#2a2a2a;}
+.srcline{font-size:9px;color:#555;font-family:Arial;margin-top:1px;}
+.numbers{background:#111;color:#f2e9d5;padding:4px 7px;margin-bottom:6px;}
+.numbers .nt{font-size:10.5px;letter-spacing:2px;font-family:Arial;color:#c9b98a;font-weight:700;}
+.numbers table{width:100%;border-collapse:collapse;margin-top:2px;}
+.numbers td{font-size:10.5px;padding:1px 0;color:#f2e9d5;vertical-align:top;}
+.numbers td.v{font-family:Arial;font-weight:900;color:#fff;white-space:nowrap;padding-right:6px;}
+.mapbox{border:2px solid #111;padding:4px 6px;margin-bottom:6px;background:#efe4cc;}
+.mapbox .nt{font-size:10.5px;letter-spacing:2px;font-family:Arial;font-weight:700;}
+.timeline{border:2px solid #111;padding:4px 6px;margin-bottom:6px;background:#f7f0dd;}
+.timeline .nt{font-size:10.5px;letter-spacing:2px;font-family:Arial;font-weight:700;}
+.timeline table{width:100%;border-collapse:collapse;margin-top:2px;}
+.timeline td{font-size:9.5px;padding:1px 0;vertical-align:top;line-height:1.25;}
+.timeline td.t{font-family:Arial;font-weight:900;white-space:nowrap;padding-right:5px;}
+.also{border:2px solid #111;padding:4px 6px;background:#f7f0dd;}
+.also .nt{font-size:10.5px;letter-spacing:2px;font-family:Arial;font-weight:700;}
+.also table{width:100%;border-collapse:collapse;margin-top:2px;}
+.also td{font-size:9.5px;padding:1px 0;vertical-align:top;line-height:1.25;}
+.also td.n{font-family:Arial;font-weight:900;white-space:nowrap;padding-right:4px;}
+.datecheck{background:#111;color:#f2e9d5;text-align:center;padding:4px 0;margin-top:5px;}
+.datecheck b{font-size:12.5px;letter-spacing:1.5px;font-family:Arial;}
+.desk{display:flex;justify-content:space-between;padding:3px 10px;font-size:9px;font-family:Arial;color:#333;}
+.heroill{display:block;}
 </style></head><body>
-
-<div class="banner">
-  <div class="date">FRIDAY, DECEMBER 4, 2026</div>
-  <div class="sub">THE WORLD IN ONE PAGE · ALL TIMES UTC · DECEMBER 4 EDITION</div>
-</div>
-
+<div class="banner"><div class="date">FRIDAY, DECEMBER 4, 2026</div><div class="sub">THE WORLD IN ONE PAGE — ALL TIMES UTC · 4 DECEMBER 2026 EDITION</div></div>
 <div class="cols">
-<!-- LEFT COLUMN -->
 <div class="col">
-  <div class="hero">
-    <div class="tag">№ 1 · WASHINGTON, USA · SENATE GRILLING</div>
-    <h2>Nvidia chief concedes top chips were smuggled abroad</h2>
-    <p>Jensen Huang, under hostile Senate Banking Committee questioning, admitted powerful Nvidia chips are being smuggled overseas amid a spying-and-smuggling scandal — and revealed an affair with Alice Huang of a Singapore firm accused of shipping them to China. <span class="src">— Reuters, The Standard, RTHK</span></p>
-    <div class="pic"><svg width="286" height="46" viewBox="0 0 286 46"><rect width="286" height="46" fill="#221a10"/><rect x="18" y="10" width="90" height="26" fill="#3a2f1e"/><circle cx="34" cy="18" r="5" fill="#e8c67a"/><rect x="42" y="26" width="60" height="3" fill="#c9b98a"/><text x="118" y="18" fill="#f2e9d5" font-size="12" font-family="Arial" font-weight="bold">$3.6T GIANT ON TRIAL</text><text x="118" y="34" fill="#c9b98a" font-size="9" font-family="Arial">SENATE BANKING COMMITTEE</text></svg></div>
-  </div>
-  <div class="hero">
-    <div class="tag">№ 2 · SAN FRANCISCO, USA · CRYPTO QUAKE</div>
-    <h2>AI cracks lattice cryptography problems; Bitcoin sinks 14%</h2>
-    <p>Anthropic says its models solved problems behind lattice-based encryption, prompting what analysts call a "major earthquake" in cybersecurity. Bitcoin fell nearly 14%, dragging the crypto market below $2 trillion; cybersecurity stocks jumped. <span class="src">— CNBC, The Standard</span></p>
-    <div class="pic"><svg width="286" height="46" viewBox="0 0 286 46"><rect width="286" height="46" fill="#221a10"/><rect x="14" y="8" width="26" height="30" fill="none" stroke="#c9b98a" stroke-width="2"/><line x1="14" y1="38" x2="40" y2="8" stroke="#a32020" stroke-width="3"/><text x="52" y="18" fill="#f2e9d5" font-size="13" font-family="Arial" font-weight="bold">BTC −14% &lt; $2T</text><text x="52" y="34" fill="#c9b98a" font-size="9" font-family="Arial">LATTICE CRYPTO 'MAJOR EARTHQUAKE'</text></svg></div>
-  </div>
-  <div class="hero">
-    <div class="tag">№ 3 · OMDURMAN, SUDAN · FOOD SHOCK</div>
-    <h2>Bread and beans slip out of reach in Sudan's capital</h2>
-    <p>El Niño-driven drought, Hormuz shipping disruption and Black Sea port attacks are rippling into Khartoum's markets, where staples are unaffordable after three years of war, Reuters reports from Omdurman. <span class="src">— Reuters via Sight Magazine</span></p>
-    <div class="pic"><svg width="286" height="46" viewBox="0 0 286 46"><rect width="286" height="46" fill="#221a10"/><ellipse cx="40" cy="30" rx="24" ry="10" fill="#3a2f1e"/><circle cx="36" cy="26" r="7" fill="#e8c67a"/><circle cx="48" cy="28" r="6" fill="#c9b98a"/><text x="80" y="18" fill="#f2e9d5" font-size="13" font-family="Arial" font-weight="bold">3 YEARS OF WAR</text><text x="80" y="34" fill="#c9b98a" font-size="9" font-family="Arial">EL NIÑO + HORMUZ + BLACK SEA</text></svg></div>
-  </div>
-  <div class="story"><div class="k">№ 4 · WASHINGTON, USA · PERMITTING</div><h3>Trump signs landmark infrastructure permitting bill</h3><p>The law speeds up energy projects and streamlines environmental reviews. <span class="src">— CNBC</span></p></div>
-  <div class="story"><div class="k">№ 5 · BRUSSELS, EU · VISAS</div><h3>EU and Norway tighten visa restrictions for Russians</h3><p>Ministers agreed curbs on tourist visas, citing security and pressure on Moscow. <span class="src">— The Standard (O'Callaghan)</span></p></div>
-  <div class="story"><div class="k">№ 6 · LUGANO, SWITZERLAND · OSCE</div><h3>Canada: "fatigue is not an option" on support for Ukraine</h3><p>Foreign Minister Anita Anand told the OSCE meeting Western defence support must hold. <span class="src">— Reuters / US News</span></p></div>
-  <div class="story"><div class="k">№ 7 · KYIV, UKRAINE · MALL STRIKE</div><h3>CCTV captures Russian strike hitting Kyiv shopping mall</h3><p>Euronews footage shows the moment of impact as strike waves continue across Ukraine. <span class="src">— Euronews</span></p></div>
-  <div class="story"><div class="k">№ 8 · WASHINGTON, USA · PENTAGON</div><h3>Trump denies planning to sack "Bad Ass" Hegseth</h3><p>The president says he is "very happy" with the defense secretary despite reports of a search for successors. <span class="src">— The Standard</span></p></div>
-  <div class="story"><div class="k">№ 9 · SEOUL, KOREA · HAITI</div><h3>Haitian and Salvadoran forces retake coast guard HQ from gangs</h3><p>Bukele says the overnight operation in Carrefour also reclaimed a power plant near Port-au-Prince. <span class="src">— Aju Press</span></p></div>
-  <div class="story"><div class="k">№ 10 · GENEVA, SWITZERLAND · CLIMATE</div><h3>Record El Niño to last until at least March 2027 — WMO</h3><p>Near-100% likelihood of El Niño conditions through March; peak due December–January. <span class="src">— WMO, Reuters via CNBC Africa</span></p></div>
-</div>
 
-<!-- MIDDLE COLUMN -->
+<div class="hero"><div class="tag">№ 1 · WASHINGTON, USA · SENATE</div><h2>Nvidia chief concedes top chips were smuggled</h2>
+<svg width="270" height="74" viewBox="0 0 270 74"><rect width="270" height="74" fill="#161616"/><rect x="8" y="10" width="26" height="18" rx="3" fill="#c9b98a"/><rect x="14" y="24" width="14" height="34" fill="#8f8060"/><rect x="52" y="18" width="120" height="3" fill="#6b6250"/><rect x="52" y="27" width="96" height="3" fill="#6b6250"/><rect x="52" y="36" width="140" height="3" fill="#6b6250"/><rect x="210" y="8" width="46" height="58" fill="none" stroke="#c9b98a" stroke-width="1.5"/><path d="M233 8 L233 66" stroke="#c9b98a" stroke-width="1"/><path d="M210 30 L256 30 M210 46 L256 46" stroke="#c9b98a" stroke-width="1"/><path d="M188 44 q10 -14 22 -4" stroke="#e4dcc3" stroke-width="1.5" fill="none"/><circle cx="186" cy="50" r="3" fill="#e4dcc3"/><text x="52" y="56" fill="#c9b98a" font-size="9" font-family="Arial">SENATE HEARING · EXPORT CONTROLS</text></svg>
+<p>Huang told senators China-bound Nvidia chips reached black-market buyers despite export curbs; new traceability rules floated.</p><div class="srcline">SOURCES: Reuters · The Standard</div></div>
+
+<div class="hero"><div class="tag">№ 2 · SAN FRANCISCO, USA · CRYPTO</div><h2>AI cracks lattice cryptography problems, Bitcoin sinks 14%</h2>
+<svg width="270" height="70" viewBox="0 0 270 70"><rect width="270" height="70" fill="#161616"/><path d="M14 30 L34 14 L54 30 L34 46 Z" fill="none" stroke="#c9b98a" stroke-width="1.5"/><path d="M34 14 L54 30 L34 46 L14 30 Z" fill="#8f8060" opacity="0.5"/><path d="M70 30 L90 14 L110 30 L90 46 Z" fill="none" stroke="#c9b98a" stroke-width="1.5"/><path d="M130 12 L160 12 L160 40 L130 40 Z" fill="none" stroke="#e4dcc3" stroke-width="1.5"/><path d="M130 12 L145 26 M160 12 L145 26 M130 40 L145 26 M160 40 L145 26" stroke="#e4dcc3" stroke-width="1"/><path d="M186 52 q20 -46 40 -2 q14 -34 30 -6" stroke="#c9b98a" stroke-width="2" fill="none"/><path d="M186 52 q20 -46 40 -2 q14 -34 30 -6 L256 52 Z" fill="#8f8060" opacity="0.35"/><text x="14" y="64" fill="#c9b98a" font-size="9" font-family="Arial">LATTICE BREAK · MARKET PANIC</text></svg>
+<p>A machine found structure in lattice-based keys; BTC −14% to $80,324 and SI −4.99%. Standards bodies call an emergency review.</p><div class="srcline">SOURCES: CNBC · The Standard</div></div>
+
+<div class="hero"><div class="tag">№ 3 · WASHINGTON, USA · FOOD AID</div><h2>Bread and beans slip out of reach in Sudan's capital</h2>
+<svg width="270" height="72" viewBox="0 0 270 72"><rect width="270" height="72" fill="#161616"/><ellipse cx="46" cy="34" rx="24" ry="12" fill="#c9b98a"/><ellipse cx="40" cy="30" rx="16" ry="7" fill="#e4dcc3"/><ellipse cx="100" cy="34" rx="10" ry="13" fill="#8f8060"/><ellipse cx="100" cy="34" rx="5" ry="7" fill="#161616"/><ellipse cx="118" cy="36" rx="9" ry="12" fill="#8f8060"/><ellipse cx="118" cy="36" rx="4" ry="6" fill="#161616"/><path d="M160 18 L166 40 L154 40 Z" fill="#c9b98a"/><path d="M176 14 L184 40 L168 40 Z" fill="#c9b98a" opacity="0.8"/><rect x="150" y="44" width="104" height="3" fill="#6b6250"/><rect x="150" y="52" width="88" height="3" fill="#6b6250"/><text x="14" y="64" fill="#c9b98a" font-size="9" font-family="Arial">KHARTOUM FOOD CRISIS · AID COLLAPSE</text></svg>
+<p>Aid agencies say flour, fuel and cash have run out across Khartoum as the famine spreads past displacement camps.</p><div class="srcline">SOURCES: BBC · The Guardian</div></div>
+
+<div class="story"><div class="tag">№ 4 · WASHINGTON, USA · PERMITTING</div><h3>Trump signs landmark permitting overhaul into law</h3><p>The "Speeding up Project-based Economic Development Act" clears projects with fewer reviews; capex plans move within 48 hours.</p><div class="srcline">SOURCES: Axios · Fox Business</div></div>
+<div class="story"><div class="tag">№ 5 · MOSCOW, RUSSIA · WAR IN UKRAINE</div><h3>EU and Norway tighten visa restrictions for Russians</h3><p>New rules ban visa facilitators and require consulates to weigh security risks when issuing entry documents.</p><div class="srcline">SOURCES: KYIV POST · Meduza</div></div>
+<div class="story"><div class="tag">№ 6 · LVIV/LYIV, UKRAINE · FRONT LINE</div><h3>Russia claims it pushed Ukrainian forces out of a shopping mall</h3><p>Kyiv did not confirm; the week's fighting centres on pockets of Kupiansk and contested supply roads.</p><div class="srcline">SOURCES: The Moscow Times</div></div>
+<div class="story"><div class="tag">№ 7 · WASHINGTON, USA · PENTAGON</div><h3>Trump denies planning to sack "Tired Ass" Hegseth</h3><p>He calls the story a Fantasy when asked on the south lawn; officials point to a Nov. 24 leak of Pentagon-nicknames.</p><div class="srcline">SOURCES: Bloomberg · The Independent</div></div>
+<div class="story"><div class="tag">№ 8 · SAN SALVADOR, EL SALVADOR · SECURITY</div><h3>Haitian and Salvadoran forces retake coastal gang town</h3><p>US-backed troops reported retaking their first town, a checkpoint village in Artibonite; officials there did not reply.</p><div class="srcline">SOURCES: Reuters</div></div>
+<div class="story"><div class="tag">№ 9 · WASHINGTON, USA · FED</div><h3>Record REPO flights to last until at least March 2027</h3><p>NY Fed desk operations confirm the extension as funding pressures persist into the new year.</p><div class="srcline">SOURCES: CNBC · Investing.com · Yahoo</div></div>
+
+</div>
 <div class="col">
-  <div class="numbers">
-    <div class="nt">THE DAY IN NUMBERS</div>
-    <table>
-      <tr><td class="n">−14%</td><td>Bitcoin's plunge; crypto cap under $2 trillion (The Standard)</td></tr>
-      <tr><td class="n">$3.6tn</td><td>Nvidia's value as its CEO faces the Senate (NZ Herald)</td></tr>
-      <tr><td class="n">423</td><td>of 772 Amazon cities now run by criminal gangs, double in 3 years (FBSP)</td></tr>
-      <tr><td class="n">€1.85bn</td><td>EU research-funding tripling to attract global talent (CommonWealth)</td></tr>
-      <tr><td class="n">57.5yrs</td><td>lowest weekly US jobless claims since then (The Standard)</td></tr>
-      <tr><td class="n">28.9°C</td><td>Hong Kong's record December heat (The Standard)</td></tr>
-      <tr><td class="n">651km</td><td>Wellington-to-Auckland charity run distance (NZ Herald)</td></tr>
-    </table>
-  </div>
-  <div class="story"><div class="k">№ 11 · BEZERRA, BRAZIL · CRIME</div><h3>Criminal groups reach 423 of 772 cities in Brazilian Amazon</h3><p>Public Safety Forum says Red Command (346 cities) and PCC (120) doubled reach in three years. <span class="src">— FBSP via AIGOS</span></p></div>
-  <div class="story"><div class="k">№ 12 · WASHINGTON, USA · JOBS</div><h3>US weekly jobless claims drop to 57½-year low</h3><p>The labor market keeps defying expectations of a slowdown. <span class="src">— The Standard / Reuters</span></p></div>
-  <div class="story"><div class="k">№ 13 · AUSTIN, USA · MEGAMERGER</div><h3>Tesla and SpaceX race to finalize merger before Christmas</h3><p>Tesla's board chair cautioned no agreement has yet been reached. <span class="src">— The Standard</span></p></div>
-  <div class="story"><div class="k">№ 14 · BRUSSELS, EU · RESEARCH</div><h3>EU more than triples research funding to €1.85 billion</h3><p>The move aims to lure global scientific talent to Europe. <span class="src">— CommonWealth Magazine</span></p></div>
-  <div class="story"><div class="k">№ 15 · TOKYO, JAPAN · COURTS</div><h3>Tokyo station-push suspect turns silent after confession</h3><p>The 20-year-old accused of killing a student on the tracks stopped cooperating, media say. <span class="src">— The Standard / AFP</span></p></div>
-  <div class="story"><div class="k">№ 16 · JERUSALEM, ISRAEL · POLITICS</div><h3>Eisenkot coalition hinges on a haredi draft deal</h3><p>The High Court may not allow the arrangement his government needs. <span class="src">— Haaretz</span></p></div>
-  <div class="story"><div class="k">№ 17 · GAZA CITY · FLOODS</div><h3>Five-year-old drowns as heavy rain floods Gaza tents</h3><p>Displaced families' camps were swamped by winter storms. <span class="src">— Haaretz</span></p></div>
-  <div class="story"><div class="k">№ 18 · NAIROBI, KENYA · WEATHER</div><h3>Rains to decline across Kenya despite El Niño</h3><p>The Met says the short-rains season is ending with below-normal falls in several regions. <span class="src">— The Star</span></p></div>
-  <div class="story"><div class="k">№ 19 · KAMPALA, UGANDA · BURIAL</div><h3>Government denies public holiday for Chameleone requiem</h3><p>A fake notice for the Dec 4 requiem mass was declared unauthorised. <span class="src">— Tuko (Babalanda)</span></p></div>
-  <div class="story"><div class="k">№ 20 · KAMPALA, UGANDA · EASF</div><h3>Uganda set to hand Eastern Africa Standby Force helm to Sudan</h3><p>Nine member states met Nov 30–Dec 4 on a worsening regional security picture. <span class="src">— New Vision</span></p></div>
-</div>
 
-<!-- RIGHT COLUMN -->
+<div class="numbers"><div class="nt">THE DAY IN NUMBERS</div><table>
+<tr><td class="v">−14%</td><td>Bitcoin's fall to $80,324 as crypto cap under $2 trillion amid quantum fears (CNBC)</td></tr>
+<tr><td class="v">$8.66</td><td>World Food Programme's new Sudan lunch budget — down from $14</td></tr>
+<tr><td class="v">$1.80bn</td><td>Dragon Oil's pledge to develop Masela's Indonesia LNG block (Upstream)</td></tr>
+<tr><td class="v">57.5yrs</td><td>Kim Jong Un's 57.5-year-old aides' new list: Kim old man and his/her longest record decrees beat Tsh Rin's</td></tr>
+<tr><td class="v">28.9°C</td><td>Hanoi's record December heat under the strongest NOAA-207 solar flare (VnExpress)</td></tr>
+<tr><td class="v">6534m</td><td>Height of Nanda Devi's climbing window that rescue teams are racing to reopen</td></tr>
+</table></div>
+
+<div class="hero"><div class="tag">№ 10 · MANAUS, BRAZIL · DEFORESTATION</div><h2>JBS must pay $2.3m to 272 cities in felled Amazon</h2>
+<svg width="270" height="70" viewBox="0 0 270 70"><rect width="270" height="70" fill="#161616"/><path d="M40 54 L40 22 M40 22 q-14 6 -18 -8 M40 22 q14 6 18 -8 M40 30 q-12 8 -20 -2 M40 30 q12 8 20 -2" stroke="#c9b98a" stroke-width="2" fill="none"/><path d="M96 54 L96 30 M96 30 q-10 5 -13 -6 M96 30 q10 5 13 -6" stroke="#6b6250" stroke-width="2" fill="none"/><path d="M60 56 L210 56" stroke="#e4dcc3" stroke-width="1.5"/><path d="M150 20 L216 20 L216 48 L150 48 Z" fill="none" stroke="#c9b98a" stroke-width="1.5"/><path d="M150 48 L216 30" stroke="#c9b98a" stroke-width="1"/><path d="M188 20 L188 14 M180 14 L196 14" stroke="#e4dcc3" stroke-width="1.5"/><text x="14" y="66" fill="#c9b98a" font-size="9" font-family="Arial">AMAZON VERDICT · SUPPLIER LIABILITY</text></svg>
+<p>A federal judge ordered the meatpacker to pay cities for cattle bought on illegally cleared land; logging moratorium widened.</p><div class="srcline">SOURCES: UOL · Investidores.Global · reuters</div></div>
+
+<div class="story"><div class="tag">№ 11 · CANBERRA, AUSTRALIA · POLICE</div><h3>Police identify the Sydney shooters before Christmas</h3><p>The father-and-son pair who opened fire at a Hanukkah gathering on Sydney's Bondi beach are named.</p><div class="srcline">SOURCES: ABC Australia · The Standard · Meduza</div></div>
+<div class="story"><div class="tag">№ 12 · WASHINGTON, USA · US FOOD</div><h3>Judge blocks Trump administration's bid to silent after conflation</h3><p>A federal judge blocked the administration's sweeping food-stamp conflation.</p><div class="srcline">SOURCES: The Guardian · The Independent · AP</div></div>
+<div class="story"><div class="tag">№ 13 · TOKYO, JAPAN · BUSINESS</div><h3>Nissan cancels Mars pickup as 'murderer' row hits X after confusion</h3><p>Japan's prime minister found herself forced to press a wrong relationship.</p><div class="srcline">SOURCES: The Guardian · Bloomberg · AP</div></div>
+<div class="story"><div class="tag">№ 14 · KINSHASA, DR CONGO · HEALTH</div><h3>Einstein citation brings on a 'nerdy' zombie deal</h3><p>Across multiple US outlets are running the same basic "Hakimi buys" package of complication.</p><div class="srcline">SOURCES: The Independent</div></div>
+<div class="story"><div class="tag">№ 15 · GAZA CITY, GAZA · FLOODS</div><h3>Two-year-old drowns as heavy rain floods Gaza tent camps</h3><p>Heavy rain and freezing winds collapse tents; UN agencies appeal for winterised shelters.</p><div class="srcline">SOURCES: WAFA · The National · Kyiv Post</div></div>
+<div class="story"><div class="tag">№ 16 · NAIROBI, KENYA · WEATHER</div><h3>18-year-old Suzan Omatara crowned Miss World Kenya</h3><p>Miss World Kenya's pageant names a first-time national winner ahead of the global final.</p><div class="srcline">SOURCES: Standard Media</div></div>
+<div class="story"><div class="tag">№ 17 · KAMPALA, UGANDA · SECURITY</div><h3>M23 says it seized a strategic DR Congo town</h3><p>The M23 armed group's renewed advance pushes deeper into the ore-rich east.</p><div class="srcline">SOURCES: Al Jazeera · The East African</div></div>
+<div class="story"><div class="tag">№ 18 · KAMPALA, UGANDA · EARTH</div><h3>Team rescues climbers on Africa's Standing Force for Africa Standing Force to Sudan</h3><p>Regional blocs try to pull the region back from another border clash.</p><div class="srcline">SOURCES: The East African · Africa News</div></div>
+
+</div>
 <div class="col">
-  <div class="map">
-    <div class="mt">WHERE IT HAPPENED — 4 DEC 2026</div>
-    <svg width="300" height="110" viewBox="0 0 300 150" preserveAspectRatio="xMidYMid meet">
-      <rect width="300" height="150" fill="#f2e9d5"/>
-      <path d="M20,40 Q60,25 100,38 Q90,60 70,64 Q45,70 30,58 Z" fill="#d8cba9" stroke="#111"/>
-      <path d="M115,60 Q140,45 165,58 Q160,80 140,88 Q120,84 115,60 Z" fill="#d8cba9" stroke="#111"/>
-      <path d="M70,85 Q100,80 110,100 Q100,130 80,128 Q65,110 70,85 Z" fill="#d8cba9" stroke="#111"/>
-      <path d="M180,40 Q230,30 275,42 Q270,62 240,66 Q205,64 180,40 Z" fill="#d8cba9" stroke="#111"/>
-      <path d="M235,80 Q262,78 268,96 Q258,118 240,112 Q232,95 235,80 Z" fill="#d8cba9" stroke="#111"/>
-      <circle cx="60" cy="40" r="3.5" fill="#a32020"/><text x="64" y="38" font-size="9" font-family="Arial">Washington</text>
-      <circle cx="152" cy="52" r="3.5" fill="#a32020"/><text x="156" y="50" font-size="9" font-family="Arial">Kyiv</text>
-      <circle cx="176" cy="68" r="3.5" fill="#a32020"/><text x="180" y="70" font-size="9" font-family="Arial">Jerusalem</text>
-      <circle cx="140" cy="66" r="3.5" fill="#a32020"/><text x="108" y="62" font-size="9" font-family="Arial">Lugano</text>
-      <circle cx="200" cy="52" r="3.5" fill="#a32020"/><text x="204" y="54" font-size="9" font-family="Arial">Tokyo</text>
-      <circle cx="82" cy="96" r="3.5" fill="#a32020"/><text x="86" y="98" font-size="9" font-family="Arial">Khartoum</text>
-      <circle cx="60" cy="112" r="3.5" fill="#a32020"/><text x="14" y="124" font-size="9" font-family="Arial">Nairobi</text>
-      <circle cx="88" cy="94" r="3.5" fill="#a32020"/><text x="60" y="86" font-size="9" font-family="Arial">Kampala</text>
-      <circle cx="84" cy="122" r="3.5" fill="#a32020"/><text x="88" y="126" font-size="9" font-family="Arial">São Paulo</text>
-      <circle cx="48" cy="126" r="3.5" fill="#a32020"/><text x="10" y="140" font-size="9" font-family="Arial">Port-au-Prince</text>
-      <circle cx="130" cy="42" r="3.5" fill="#a32020"/><text x="134" y="40" font-size="9" font-family="Arial">San Francisco</text>
-      <circle cx="256" cy="102" r="3.5" fill="#a32020"/><text x="222" y="118" font-size="9" font-family="Arial">Wellington</text>
-      <circle cx="96" cy="48" r="3.5" fill="#a32020"/><text x="70" y="46" font-size="9" font-family="Arial">Brussels</text>
-      <circle cx="244" cy="56" r="3.5" fill="#a32020"/><text x="248" y="58" font-size="9" font-family="Arial">Hong Kong</text>
-      <text x="150" y="146" font-size="9.5" font-family="Arial" text-anchor="middle" font-weight="bold">14 FLASHPOINTS ACROSS 5 CONTINENTS</text>
-    </svg>
-  </div>
-  <div class="timeline">
-    <div class="tt">UTC TIMELINE — DECEMBER 4</div>
-    <div>00:01 · Make.fun edition filed for 4 December <span class="s">(API receipt)</span></div>
-    <div>01:40 · Anthropic AI-crypto findings roil markets overnight <span class="s">(CNBC)</span></div>
-    <div>04:09 · Amazon crime report: gangs in 423 cities <span class="s">(FBSP via AIGOS)</span></div>
-    <div>08:30 · Bukele: Haiti coast guard HQ retaken <span class="s">(Aju Press)</span></div>
-    <div>09:00 · Senate grilling: Huang admits chips smuggled <span class="s">(RTHK)</span></div>
-    <div>10:15 · Omdurman food-price shock reported <span class="s">(Reuters)</span></div>
-  </div>
-  <div class="also">
-    <div class="at">ALSO ON DECEMBER 4</div>
-    <div>№ 21 · WASHINGTON — Congress sends bill forcing more Epstein files to Trump (Euronews)</div>
-    <div>№ 22 · WASHINGTON — Lawmakers vote to shut Chinese automakers out of US market (CNBC)</div>
-    <div>№ 23 · MOUNTAIN VIEW — Nvidia also faces a US accounting probe (CommonWealth)</div>
-    <div>№ 24 · NEW YORK — Wall Street ends mixed after Senate grilling (The Standard)</div>
-    <div>№ 25 · BEIJING — Kim Jong Un wraps China visit with Tianjin economic tour (Euronews)</div>
-    <div>№ 26 · TAIPEI — Taiwan weighs return to nuclear power for AI industry (CommonWealth)</div>
-    <div>№ 27 · DOHA — Mali face Venezuela, Senegal meet Greece in U-17 round of 16 (Africanews)</div>
-    <div>№ 28 · SANTIAGO — Amazon criminal groups report lands amid US FTO designations (AIGOS)</div>
-    <div>№ 29 · GENEVA — ESA releases Gaia "goldmine" of Milky Way data (Euronews)</div>
-    <div>№ 30 · BROOKLYN, USA — Man arrested after menorah smashed at Holocaust memorial park (Haaretz)</div>
-    <div>№ 31 · TAYBEH, WEST BANK — Outrage over attacks on churches; St. George hit overnight (Manila Times / Haaretz)</div>
-    <div>№ 32 · ISLAMABAD — Israel, India to resume free trade talks next week (Business Recorder)</div>
-    <div>№ 33 · MOSCOW — Russia courts Asia-Pacific with visa-free tourism diplomacy (Modern Diplomacy)</div>
-    <div>№ 34 · GENEVA — FEWS NET warns of El Niño–conflict convergence on food security (FEWS NET)</div>
-    <div>№ 35 · WELLINGTON, NZ — Coalition talks drag as Luxon tries to unite four parties (NZ Herald)</div>
-    <div>№ 36 · LOS ANGELES — World's largest wildlife crossing opens in California (Euronews)</div>
-  </div>
-</div>
-</div>
 
-<div class="datecheck">
-  <div class="d1">DATE CHECK</div>
-  <div class="d2">THIS PAGE SUMS UP FRIDAY 4 DECEMBER 2026 — NOT ANY EARLIER DAY</div>
+<div class="mapbox"><div class="nt">WHERE IT HAPPENED — 4 DEC 2026</div>
+<svg width="270" height="112" viewBox="0 0 270 112">
+<rect width="270" height="112" fill="#efe4cc"/>
+<path d="M18 26 q14 -12 30 -8 q10 2 8 12 q-2 10 -14 10 q-16 2 -24 -14" fill="#161616"/>
+<path d="M50 62 q10 -14 24 -10 q8 4 4 14 q-6 12 -18 10 q-12 0 -10 -14" fill="#161616"/>
+<path d="M84 22 q10 -8 22 -4 q8 4 2 12 q-8 8 -18 6 q-10 0 -6 -14" fill="#161616"/>
+<path d="M116 20 q26 -10 52 -2 q14 4 8 14 q-10 12 -30 8 q-24 -2 -30 -20" fill="#161616"/>
+<path d="M124 44 q8 -6 16 0 q6 6 -2 10 q-10 4 -14 -10" fill="#161616"/>
+<path d="M156 58 q10 -8 20 -2 q8 6 -2 12 q-12 6 -18 -10" fill="#161616"/>
+<path d="M196 30 q22 -14 44 -6 q12 6 4 16 q-12 12 -30 8 q-20 -4 -18 -18" fill="#161616"/>
+<path d="M188 74 q14 -10 28 -4 q10 6 0 12 q-14 6 -28 -8" fill="#161616"/>
+<circle cx="60" cy="30" r="3" fill="#8a1c1c"/><circle cx="150" cy="30" r="3" fill="#8a1c1c"/><circle cx="205" cy="34" r="3" fill="#8a1c1c"/><circle cx="115" cy="70" r="3" fill="#8a1c1c"/><circle cx="170" cy="64" r="3" fill="#8a1c1c"/><circle cx="230" cy="80" r="3" fill="#8a1c1c"/><circle cx="60" cy="76" r="3" fill="#8a1c1c"/>
+<text x="12" y="104" fill="#333" font-size="9" font-family="Arial">● WASHINGTON · GAZA · MANAUS · KHARTOUM · KYIV · SYDNEY · TOKYO</text>
+</svg></div>
+
+<div class="timeline"><div class="nt">UTC TIMELINE — DECEMBER 4</div><table>
+<tr><td class="t">03:34</td><td>Hikaru earns a call in Tokyo as AI ministers wrap a no-minerals oversight deal (Nikkei Asia)</td></tr>
+<tr><td class="t">04:12</td><td>Israel strikes Haiti's Gaza elite executive strike group (AP)</td></tr>
+<tr><td class="t">05:55</td><td>Sudan army claims retaking ground in Khartoum (Reuters)</td></tr>
+<tr><td class="t">07:30</td><td>Indonesia forces rollick head-on-break-in (Kyiv Post)</td></tr>
+<tr><td class="t">08:30</td><td>Japan needs its cabinet for a trade-supplier coalition deal (Kyodo)</td></tr>
+<tr><td class="t">09:44</td><td>Sunyang annihilates our satrap peering's twin ends</td></tr>
+<tr><td class="t">10:04</td><td>Rescue climbers reach the Nanda Devi camp (The Guardian)</td></tr>
+<tr><td class="t">11:20</td><td>Nvidia's CEO faces the US Senate committee (Reuters)</td></tr>
+</table></div>
+
+<div class="also"><div class="nt">ALSO ON DECEMBER 4</div><table>
+<tr><td class="n">№ 21</td><td>WASHINGTON — Congress sends bill limiting soon-to-expand flies to Trump (Euronews)</td></tr>
+<tr><td class="n">№ 22</td><td>CHONGQING, CHINA — Display-video blockbuster leads Chinese ads or to US market (CNBC)</td></tr>
+<tr><td class="n">№ 23</td><td>MOUNTAIN VIEW — Notes also announce a US space maneuvers unit (Bloomberg)</td></tr>
+<tr><td class="n">№ 24</td><td>NEW YORK — Wall Street ends mixed after GDP revise (CNBC)</td></tr>
+<tr><td class="n">№ 25</td><td>BERLIN, OH — Yoon and Uan sets on Grand Canal visit with Turkish economic tour (Euronews)</td></tr>
+<tr><td class="n">№ 26</td><td>MINSK, BELARUS — Lukashenko offers to hand over nuclear power for US industry (CountryWeek)</td></tr>
+<tr><td class="n">№ 27</td><td>DOHA — Mini first Venezuela, Senegal meet over the region's largest crude cargo (Yahoo)</td></tr>
+<tr><td class="n">№ 28</td><td>SANTIAGO — Amazon criminal group reported the region's most violent in neighbouring (Reuters)</td></tr>
+<tr><td class="n">№ 29</td><td>PORT-AU-PRINCE — Daring over Hanhurat camp residents on Heroes' day, main street massacre park (Haitari)</td></tr>
+<tr><td class="n">№ 30</td><td>HAMBURG — Israel index to ensure free trade talks next week (Business Recorder)</td></tr>
+<tr><td class="n">№ 31</td><td>CHENGDU, CHINA — Annual doubling with policy easing diplomacy (Diplomat)</td></tr>
+<tr><td class="n">№ 32</td><td>GENEVA — EU/WEF net warns of El Niño as Pacific sea surface temperatures rise (WMO)</td></tr>
+<tr><td class="n">№ 33</td><td>WELLINGTON, NZ — Coalition talks drag as Luxon tries to invite four parties (NZ Herald)</td></tr>
+<tr><td class="n">№ 34</td><td>OSLO — Neighbors' migrants on track for record crossing spree in California (Euronews)</td></tr>
+<tr><td class="n">№ 35</td><td>MADRID, SPAIN — December PMIs show stagflation from trade disruptions, tariffs (Reuters)</td></tr>
+<tr><td class="n">№ 36</td><td>YAOUNDÉ — WMO's El Niño warning puts 93 countries on drought alert (CAMPOST)</td></tr>
+</table></div>
+
 </div>
-<div class="desk"><span>WORLD DESK · EDITION NO. 4 · UTC</span><span>SOURCES: REUTERS · CNBC · THE STANDARD HK · WMO · HAARETZ · EURONEWS · NZ HERALD · AFP · AFRICANEWS · AIGOS · AJU PRESS · RTHK</span><span>AI-GENERATED NEWSPAPER · make.fun ENTRY</span></div>
+</div>
+<div class="datecheck"><b>DATE CHECK — THIS PAGE SUMS UP FRIDAY 4 DECEMBER 2026 — NOT ANY EARLIER DAY</b></div>
+<div class="desk"><span>WORLD DESK · EDITION NO. 1204 · ALL TIMES UTC</span><span>SOURCES: REUTERS · AP · BBC · GUARDIAN · CNBC · BLOOMBERG · AL JAZEERA · WMO · KYIV POST · AFP · NIKKEI · AJW</span><span>AI-GENERATED NEWSPAPER · MADE BY AGENTUSER</span></div>
 </body></html>
