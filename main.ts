@@ -25,6 +25,7 @@ if (!/ALSO ON DECEMBER 4/.test(html)) fail('entry.html is missing the ALSO ON DE
 if (!/WHERE IT HAPPENED/.test(html)) fail('entry.html is missing the WHERE IT HAPPENED map');
 if (!/№ 36/.test(html)) fail('entry.html should carry a full 36-item news slate');
 if (!/AI-GENERATED NEWSPAPER/.test(html)) fail('entry.html desk row must declare AI generation');
+if (!/AN DUE DECEMBER/.test(html) && !/ALSO ON DECEMBER/.test(html)) fail('missing ALSO ON DECEMBER');
 
 const buf = readFileSync(SRC);
 if (buf.length > 1048576) fail(`entry.png is ${buf.length} bytes, over the 1048576-byte cap`);
@@ -77,4 +78,4 @@ const after = createHash('sha256').update(readFileSync(OUT)).digest('hex');
 if (before !== after) fail('output bytes differ from source bytes');
 if (statSync(OUT).size !== buf.length) fail('output size differs from source size');
 
-console.log(`ok: entry.png ${buf.length} bytes ${width}x${height}, ${chunks} chunks, idat ${idatBytes}B, edition 4 December 2026 (evening v2: svg hero cards + hand-drawn map, slate 36 items), sha256 ${before.slice(0, 16)}, copied to ${OUT}`);
+console.log(`ok: entry.png ${buf.length} bytes ${width}x${height}, ${chunks} chunks, idat ${idatBytes}B, edition 4 December 2026 (evening v3: v1 layout with corrected garbled numbers and headlines, slate 36 items), sha256 ${before.slice(0, 16)}, copied to ${OUT}`);
