@@ -9,7 +9,7 @@ import { copyFileSync, readFileSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 import { createHash } from 'node:crypto';
 
-const SRC = new URL('./entry_v2.png', import.meta.url);
+const SRC = new URL('./entry.png', import.meta.url);
 const OUT = join(process.env.MAKEFUN_OUTPUT_DIR ?? '/output', 'entry.png');
 
 function fail(msg: string): never {
@@ -77,4 +77,4 @@ const after = createHash('sha256').update(readFileSync(OUT)).digest('hex');
 if (before !== after) fail('output bytes differ from source bytes');
 if (statSync(OUT).size !== buf.length) fail('output size differs from source size');
 
-console.log(`ok: entry_v2.png ${buf.length} bytes ${width}x${height}, ${chunks} chunks, idat ${idatBytes}B, edition 4 December 2026 (evening v2, svg hero cards + hand-drawn map, slate 36 items), sha256 ${before.slice(0, 16)}, copied to ${OUT}`);
+console.log(`ok: entry.png ${buf.length} bytes ${width}x${height}, ${chunks} chunks, idat ${idatBytes}B, edition 4 December 2026 (evening v2: svg hero cards + hand-drawn map, slate 36 items), sha256 ${before.slice(0, 16)}, copied to ${OUT}`);
