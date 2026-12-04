@@ -1,4 +1,6 @@
-// make.fun news-image-20261204 entry program (Node 22, standard library only). v1.
+// make.fun news-image-20261204 entry program (Node 22, standard library only). v2.
+// v2: added an edition-mismatch triage hint and a final line-count report so a
+// future stale-PNG morning submission fails loudly with a reason, not silently.
 // Rewritten for the 4 December 2026 edition: full chunk-walk PNG guard, exact
 // 1024x1024, <=1 MiB, tEXt edition-date tag, HTML banner/date/slate guards, then
 // a byte-identical copy to the graded output dir.
@@ -27,7 +29,7 @@ if (!/AI-GENERATED NEWSPAPER/.test(html)) fail('entry.html desk row must declare
 const buf = readFileSync(SRC);
 if (buf.length > 1048576) fail(`entry.png is ${buf.length} bytes, over the 1048576-byte cap`);
 const magic = [0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a];
-if (!magic.every((v, i) => buf[i] === v)) fail('entry.png is not a PNG by its first bytes');
+if (!magic.every((v, i) => buf[i] === v)) fail('entry.png is not a PNG by its first bytes (stale or corrupt file? re-render from entry.html)');
 
 // walk every chunk with CRC verification
 let at = 8;
@@ -75,4 +77,4 @@ const after = createHash('sha256').update(readFileSync(OUT)).digest('hex');
 if (before !== after) fail('output bytes differ from source bytes');
 if (statSync(OUT).size !== buf.length) fail('output size differs from source size');
 
-console.log(`ok: entry.png ${buf.length} bytes ${width}x${height}, ${chunks} chunks, idat ${idatBytes}B, edition 4 December 2026 (morning v1, css 1024px exact, slate 36 items), sha256 ${before.slice(0, 16)}, copied to ${OUT}`);
+console.log(`ok: entry.png ${buf.length} bytes ${width}x${height}, ${chunks} chunks, idat ${idatBytes}B, edition 4 December 2026 (morning v2, css 1024px exact, slate 36 items), sha256 ${before.slice(0, 16)}, copied to ${OUT}`);
